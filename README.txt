@@ -1,10 +1,11 @@
-SOSYAL TESİS MENÜSÜ
+SOSYAL TESİS MENÜSÜ - FOTOĞRAFLI SÜRÜM
+
+Menüdeki öğle ve akşam sekmeleri, mevcut ürün adları ve fiyatları korunarak fotoğraflı kart düzenine dönüştürülmüştür. Fotoğraflar temsili yemek görselleridir.
 
 GitHub Pages'e yükleme:
 1. ZIP dosyasını bilgisayarınızda çıkarın.
-2. GitHub deponuzun ana dizinine index.html, style.css, script.js ve README.txt dosyalarını yükleyin.
-3. GitHub deposunda Settings > Pages bölümüne girin.
-4. Deploy from a branch seçin; main ve /(root) seçili olsun.
-5. Save'e basın. Yayınlanan site adresiniz GitHub Pages bölümünde görünür.
+2. İçindeki index.html, style.css, script.js, README.txt ve images klasörünü GitHub deponuzun ana dizinine yükleyin.
+3. Settings > Pages bölümünde Deploy from a branch seçin; main ve /(root) seçili olsun.
+4. Save'e basın.
 
-Menüdeki öğle ve akşam sekmeleri, mobil uyumlu görünüm ve yazdırma desteği dahildir.
+Not: Görseller menü sunumunda kullanılmak üzere hazırlanmış temsili fotoğraflardır; tesisin gerçek tabak fotoğrafları değildir.
