@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#173b68">
-  <meta name="description" content="Sosyal Tesis öğle ve akşam yemek menüsü.">
+  <meta name="description" content="Sosyal Tesis günlük öğle yemeği bilgilendirmesi ve akşam yemek menüsü.">
   <title>Sosyal Tesis | Menü</title>
   <link rel="stylesheet" href="style.css">
 </head>
@@ -14,13 +14,9 @@
       <div class="eyebrow">SOSYAL TESİS MÜDÜRLÜĞÜ</div>
       <h1>MENÜMÜZ</h1>
       <div class="ornament" aria-hidden="true"><span></span><i>✦</i><span></span></div>
-      <nav class="tabs" aria-label="Menü seçimi">
-        <button class="tab active" type="button" data-tab="lunch" aria-selected="true">Öğle Menüsü</button>
-        <button class="tab" type="button" data-tab="dinner" aria-selected="false">Akşam Menüsü</button>
-      </nav>
     </header>
 
-    <section class="menu-panel active" id="lunch" aria-labelledby="lunch-title">
+    <section class="menu-panel lunch-panel" id="lunch" aria-labelledby="lunch-title">
       <div class="menu-heading">
         <p class="overline">HAFTA İÇİ</p>
         <h2 id="lunch-title">Öğle Yemeği</h2>
@@ -28,30 +24,7 @@
       </div>
       <p class="notice">Haftalık olarak yayımlanan yemek listesinde yer alan yemekler, hafta içi her gün 12.00 – 13.00 saatleri arasında sunulmaktadır.</p>
 
-      <section class="category">
-        <h3>Çorba, Pilav ve Salatalar</h3>
-        <div class="items">
-          <div class="item"><span>Tarhana Çorbası</span><b>20 TL</b></div>
-          <div class="item"><span>Tavuk Suyu Çorbası</span><b>20 TL</b></div>
-          <div class="item"><span>Tel Şehriye Çorbası</span><b>20 TL</b></div>
-          <div class="item"><span>Yayla Çorbası</span><b>20 TL</b></div>
-          <div class="item"><span>Mercimek Çorbası</span><b>20 TL</b></div>
-          <div class="item"><span>Yoğurtlu Yarma Çorbası</span><b>20 TL</b></div>
-          <div class="item"><span>Arpa Şehriye Çorbası</span><b>20 TL</b></div>
-          <div class="item"><span>Domates Çorbası</span><b>20 TL</b></div>
-          <div class="item"><span>Ezogelin Çorbası</span><b>20 TL</b></div>
-          <div class="item"><span>A. Şehriyeli Pirinç Pilavı</span><b>20 TL</b></div>
-          <div class="item"><span>Bulgur Pilavı</span><b>20 TL</b></div>
-          <div class="item"><span>Nohutlu Pilav</span><b>20 TL</b></div>
-          <div class="item"><span>Salçalı Makarna</span><b>20 TL</b></div>
-          <div class="item"><span>Cacık</span><b>20 TL</b></div>
-          <div class="item"><span>Çoban Salata</span><b>20 TL</b></div>
-          <div class="item"><span>Domates Soslu Makarna</span><b>20 TL</b></div>
-          <div class="item"><span>Acılı Ezme</span><b>20 TL</b></div>
-          <div class="item"><span>Haydari</span><b>20 TL</b></div>
-          <div class="item"><span>Mevsim Salata</span><b>20 TL</b></div>
-        </div>
-      </section>
+    </section>
 
       <section class="category">
         <h3>Ana Yemekler</h3>
@@ -107,7 +80,7 @@
 
     </section>
 
-    <section class="menu-panel" id="dinner" aria-labelledby="dinner-title" hidden>
+    <section class="menu-panel dinner-panel" id="dinner" aria-labelledby="dinner-title">
       <div class="menu-heading">
         <p class="overline">HER GÜN</p>
         <h2 id="dinner-title">Akşam Yemeği</h2>
@@ -135,6 +108,8 @@
           <div class="item"><span>Et Şiş</span><b>240 TL</b></div>
           <div class="item"><span>Kuzu Şiş</span><b>260 TL</b></div>
           <div class="item"><span>Karışık Izgara</span><b>275 TL</b></div>
+          <div class="item"><span>Balık Çipura (Cuma günleri)</span><b>275 TL</b></div>
+          <div class="item"><span>Balık Levrek (Cuma günleri)</span><b>290 TL</b></div>
         </div>
       </section>
       <section class="category">
@@ -170,8 +145,8 @@
       </section>
     </section>
 
+    <div class="respect-note">Vatani görevini büyük bir özveriyle yerine getiren ve amatör ruhla profesyonel hizmet vermeye çalışan Mehmetçiklerimize lütfen saygılı olalım.</div>
     <footer>AFİYET OLSUN</footer>
   </main>
-  <script src="script.js"></script>
 </body>
 </html>
