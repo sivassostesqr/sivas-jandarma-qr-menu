@@ -42,7 +42,7 @@ body {
   background-color: var(--navy-deep);
   background-image:
     linear-gradient(180deg, rgba(7, 25, 48, .78) 0%, rgba(8, 31, 58, .38) 48%, rgba(8, 28, 52, .78) 100%),
-    url("images/jandarma-binasi.jpg");
+    url("images/bayrak.gif");
   background-size: cover;
   background-position: center 43%;
 }
